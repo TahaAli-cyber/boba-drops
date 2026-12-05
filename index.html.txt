@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+
+<head>
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+	<h1>BABAR AZAM</h1>
+	<h2>KING OF CRICKET
+	<p>Babar Azam is a right-handed Pakistani international cricketer and the current captain of Pakistan's Test team. Born on October 15, 1994, in Lahore, he is widely regarded as one of Pakistan's premier modern top-order batters across all formats.</p>
+	<br>
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNjL5gQHQexKMWK_KcoywrjaIhGvt4-MlqRNXGFUFHtg&s=10" alt="">
+
+</body>
+
+</html>

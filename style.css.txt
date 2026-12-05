@@ -1,0 +1,14 @@
+body {
+	font-family: Robto
+	display: grid;
+	min-height: 100vh;
+  	
+	text-align: center;
+	color:green;
+background-color:black;
+}
+img{
+	place-content: center;\
+	image-resolution: 50p;
+
+}
